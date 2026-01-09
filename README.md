@@ -6,7 +6,7 @@ At **FlexiFit**, our fitness tracking app initially looked flawless in Figma and
 
 This README explains **how we translated a static Figma design into a fully responsive Flutter UI**, while preserving **visual consistency, responsiveness, and accessibility** across devices.
 
----
+----
 
 ## 🚨 The Core Problem: Static Design Meets Dynamic Reality
 
